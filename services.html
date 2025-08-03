@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - HomeCare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'trust-blue': '#2563eb',
+                        'hygiene-green': '#22c55e',
+                        'soft-blue': '#DBEAFE',
+                        'warm-gray': '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20"></svg>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-900">HomeCare</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-blue-600 transition-colors">Pricing</a>
+                    <a href="reviews.html" class="text-gray-700 hover:text-blue-600 transition-colors">Reviews</a>
+                    <a href="whychoose.html" class="text-gray-700 hover:text-blue-600 transition-colors">Why Choose</a>
+
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                    Call Us: +91-9876543210
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Services Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h3>
+                <p class="text-lg text-gray-600">Professional domestic help services tailored to your needs</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- House Maids -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Broom Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M3 21l9-9m0 0l6 6m-6-6V3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">House Maids</h4>
+                    <p class="text-gray-600 text-sm mb-4">Professional cleaning and housekeeping services</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Elderly Care -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Heart Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M12 21C12 21 7 16.5 5 13.5C3 10.5 5.5 7 9 7C10.5 7 12 8.5 12 8.5C12 8.5 13.5 7 15 7C18.5 7 21 10.5 19 13.5C17 16.5 12 21 12 21Z" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Elderly Care</h4>
+                    <p class="text-gray-600 text-sm mb-4">Compassionate care for elderly members</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Cooks -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Chef Hat Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M4 10a8 8 0 0116 0v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2z" />
+                            <path d="M8 16v2a2 2 0 002 2h4a2 2 0 002-2v-2" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Cooks</h4>
+                    <p class="text-gray-600 text-sm mb-4">Skilled cooks for homemade meals (Regional)</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Patient Care -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Medical Cross Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="9" y="4" width="6" height="16" rx="3" />
+                            <rect x="4" y="9" width="16" height="6" rx="3" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Patient Care</h4>
+                    <p class="text-gray-600 text-sm mb-4">Professional patient caretakers</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Nurses -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Nurse Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="7" y="7" width="10" height="10" rx="5" />
+                            <path d="M12 12v4" />
+                            <path d="M10 14h4" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Nurses</h4>
+                    <p class="text-gray-600 text-sm mb-4">Qualified nursing professionals</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Japa Maids -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Mother & Baby Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="8" cy="15" r="3" />
+                            <circle cx="16" cy="12" r="2" />
+                            <path d="M8 15c0-4 8-4 8 0" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Japa Maids</h4>
+                    <p class="text-gray-600 text-sm mb-4">Specialized postnatal care helpers</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Overseas Maid -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Globe Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Overseas Maid</h4>
+                    <p class="text-gray-600 text-sm mb-4">Trained maids for overseas assignments</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Massage Maid -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Spa Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <ellipse cx="12" cy="12" rx="8" ry="4" />
+                            <path d="M4 12c0 4 16 4 16 0" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Massage Maid</h4>
+                    <p class="text-gray-600 text-sm mb-4">Professional massage services for adults</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Baby Massage Maid -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Baby Massage Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M8 16c0 2 8 2 8 0" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Baby Massage Maid</h4>
+                    <p class="text-gray-600 text-sm mb-4">Gentle massage for babies by trained staff</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Babysitter -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Babysitter Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="12" cy="10" r="4" />
+                            <path d="M8 16c0 2 8 2 8 0" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Babysitter</h4>
+                    <p class="text-gray-600 text-sm mb-4">Caring and experienced babysitters</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Housekeeping -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Cleaning Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="7" y="7" width="10" height="10" rx="5" />
+                            <path d="M12 12v4" />
+                            <path d="M10 14h4" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Housekeeping</h4>
+                    <p class="text-gray-600 text-sm mb-4">Professional cleaning and housekeeping services</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Drivers -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Car Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="3" y="11" width="18" height="6" rx="3" />
+                            <circle cx="7" cy="17" r="2" />
+                            <circle cx="17" cy="17" r="2" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Drivers</h4>
+                    <p class="text-gray-600 text-sm mb-4">Experienced and reliable drivers available for hire</p>
+                    <button class="bg-trust-blue text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-600 transition-colors">Book Now</button>
+                </div>
+                <!-- Pet Care -->
+                <div class="service-card bg-soft-blue p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Paw Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="6" cy="8" r="2" />
+                            <circle cx="18" cy="8" r="2" />
+                            <circle cx="12" cy="17" r="3" />
+                            <circle cx="7" cy="16" r="1.5" />
+                            <circle cx="17" cy="16" r="1.5" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Pet Care</h4>
+                    <p class="text-gray-600 text-sm mb-4">Loving and professional care for your pets</p>
+                    <button class="bg-hygiene-green text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Modal Overlay -->
+    <div id="modalOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div id="modalContent" class="bg-white rounded-xl shadow-2xl max-w-sm w-full max-h-[90vh] overflow-y-auto transform transition-all">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 bg-trust-blue rounded-lg flex items-center justify-center mr-2">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold">HomeCare</h4>
+                    </div>
+                    <p class="text-gray-400">India's most trusted domestic help platform. Professional, verified, and reliable services at your doorstep.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">House Maids</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Babysitters</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Elderly Care</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cooks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Company</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Safety & Security</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 +91-9876543210</li>
+                        <li>✉️ support@homecare.in</li>
+                        <li>📍 Mumbai, Delhi, Bangalore</li>
+                        <li>🕒 24/7 Customer Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 HomeCare. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Service data
+        const services = {
+            'House Maids': {
+                title: 'House Maids',
+                description: 'Professional cleaning and housekeeping services for your home',
+                features: ['Daily cleaning & organizing', 'Kitchen & bathroom cleaning', 'Dusting & mopping', 'Laundry assistance'],
+                pricing: 'Starting from ₹6,000/month',
+                color: 'trust-blue'
+            },
+            'Babysitters': {
+                title: 'Babysitters',
+                description: 'Caring and experienced babysitters for your little ones',
+                features: ['Child supervision & care', 'Play activities & games', 'Meal preparation for kids', 'Educational support'],
+                pricing: 'Starting from ₹12,000/month',
+                color: 'hygiene-green'
+            },
+            'Elderly Care': {
+                title: 'Elderly Care',
+                description: 'Compassionate care for your elderly family members',
+                features: ['Personal care assistance', 'Medication reminders', 'Companionship', 'Light housekeeping'],
+                pricing: 'Starting from ₹15,000/month',
+                color: 'trust-blue'
+            },
+            'Cooks': {
+                title: 'Cooks',
+                description: 'Skilled cooks for delicious homemade meals',
+                features: ['Daily meal preparation', 'Regional cuisine expertise', 'Kitchen maintenance', 'Grocery planning'],
+                pricing: 'Starting from ₹10,000/month',
+                color: 'hygiene-green'
+            },
+            'Patient Care': {
+                title: 'Patient Caretakers',
+                description: 'Professional patient caretakers for medical support',
+                features: ['Medical assistance', 'Personal hygiene care', 'Mobility support', '24/7 monitoring'],
+                pricing: 'Starting from ₹18,000/month',
+                color: 'trust-blue'
+            },
+            'Nurses': {
+                title: 'Qualified Nurses',
+                description: 'Qualified nursing professionals for medical care',
+                features: ['Medical procedures', 'Wound care', 'Injection administration', 'Health monitoring'],
+                pricing: 'Starting from ₹25,000/month',
+                color: 'hygiene-green'
+            },
+            'Drivers': {
+                title: 'Professional Drivers',
+                description: 'Experienced and reliable drivers for your family',
+                features: ['Safe transportation', 'Vehicle maintenance', 'Route planning', 'Emergency assistance'],
+                pricing: 'Starting from ₹12,000/month',
+                color: 'trust-blue'
+            },
+            'Japa Maids': {
+                title: 'Japa Maids',
+                description: 'Specialized postnatal care helpers for new mothers',
+                features: ['Newborn care', 'Mother care support', 'Nutritious meal prep', 'Household management'],
+                pricing: 'Starting from ₹25,000/month',
+                color: 'hygiene-green'
+            },
+            'Overseas Maid': {
+                title: 'Overseas Maid',
+                description: 'Trained maids for overseas assignments',
+                features: ['International placement', 'Language proficiency', 'Cultural training', 'Verified background'],
+                pricing: 'Starting from ₹30,000/month',
+                color: 'trust-blue'
+            },
+            'Massage Maid': {
+                title: 'Massage Maid',
+                description: 'Professional massage services for adults',
+                features: ['Full body massage', 'Relaxation techniques', 'Certified staff', 'Home service'],
+                pricing: 'Starting from ₹8,000/month',
+                color: 'hygiene-green'
+            },
+            'Baby Massage Maid': {
+                title: 'Baby Massage Maid',
+                description: 'Gentle massage for babies by trained staff',
+                features: ['Baby oil massage', 'Certified baby masseuse', 'Safe & hygienic', 'Home visits'],
+                pricing: 'Starting from ₹7,000/month',
+                color: 'hygiene-green'
+            },
+            'Babysitter': {
+                title: 'Babysitter',
+                description: 'Caring and experienced babysitters',
+                features: ['Child supervision & care', 'Play activities & games', 'Meal preparation for kids', 'Educational support'],
+                pricing: 'Starting from ₹12,000/month',
+                color: 'hygiene-green'
+            },
+            'Housekeeping': {
+                title: 'Housekeeping',
+                description: 'Professional cleaning and housekeeping services',
+                features: ['Daily cleaning & organizing', 'Kitchen & bathroom cleaning', 'Dusting & mopping', 'Laundry assistance'],
+                pricing: 'Starting from ₹6,000/month',
+                color: 'trust-blue'
+            },
+            'Pet Care': {
+                title: 'Pet Care',
+                description: 'Loving and professional care for your pets',
+                features: ['Dog walking & exercise', 'Feeding & grooming', 'Pet sitting', 'Medication administration', 'Play & companionship'],
+                pricing: 'Starting from ₹5,000/month',
+                color: 'hygiene-green'
+            }
+        };
+        // Modal functions
+        function openModal(serviceName) {
+            const service = services[serviceName];
+            if (!service) return;
+            const modalContent = document.getElementById('modalContent');
+            const colorClass = service.color === 'trust-blue' ? 'bg-blue-600' : 'bg-green-600';
+            modalContent.innerHTML = `
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 ${colorClass} rounded-full flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">${service.title}</h3>
+                    <p class="text-gray-600 mb-4">${service.description}</p>
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">What's Included:</h4>
+                        <ul class="space-y-1">
+                            ${service.features.map(feature => `
+                                <li class="flex items-center text-sm text-gray-600">
+                                    <svg class="w-4 h-4 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    ${feature}
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                        <div class="text-sm text-gray-600">Pricing</div>
+                        <div class="text-xl font-bold text-gray-900">${service.pricing}</div>
+                        <div class="text-xs text-gray-500 mt-1">✓ Free replacement within 1 year ✓ No advance payment</div>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button onclick="bookService('${serviceName}')" class="flex-1 ${colorClass} text-white py-3 px-4 rounded-lg font-semibold hover:opacity-90 transition-opacity">Book Now</button>
+                        <button onclick="getQuote('${serviceName}')" class="flex-1 border-2 border-gray-300 text-gray-700 py-3 px-4 rounded-lg font-semibold hover:bg-gray-50 transition-colors">Get Quote</button>
+                    </div>
+                </div>
+            `;
+            document.getElementById('modalOverlay').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() {
+            document.getElementById('modalOverlay').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        function bookService(serviceName) {
+            closeModal();
+            alert(`Great choice! Our team will contact you within 2 hours to schedule your ${serviceName} service. We'll discuss your specific requirements and arrange a suitable time.`);
+        }
+        function getQuote(serviceName) {
+            closeModal();
+            // You can add logic to pre-fill a contact form or scroll to contact section
+        }
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Book Now') && button.closest('.service-card')) {
+                button.addEventListener('click', function() {
+                    const serviceCard = this.closest('.service-card');
+                    const serviceName = serviceCard.querySelector('h4').textContent;
+                    openModal(serviceName);
+                });
+            }
+        });
+        // Close modal when clicking outside
+        document.getElementById('modalOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

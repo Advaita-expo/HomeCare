@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - HomeCare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'trust-blue': '#2563eb',
+                        'hygiene-green': '#22c55e',
+                        'soft-blue': '#DBEAFE',
+                        'warm-gray': '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20"></svg>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-900">HomeCare</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-blue-600 transition-colors">Pricing</a>
+                    <a href="reviews.html" class="text-gray-700 hover:text-blue-600 transition-colors">Reviews</a>
+                    <a href="whychoose.html" class="text-gray-700 hover:text-blue-600 transition-colors">Why Choose</a>
+
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                    Call Us: +91-9876543210
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Pricing Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Transparent Pricing</h3>
+                <p class="text-lg text-gray-600">Choose the plan that works best for your needs</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Part-time Plan -->
+                <div class="bg-soft-blue p-6 rounded-xl shadow-lg">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Part-time</h4>
+                    <div class="text-3xl font-bold text-trust-blue mb-4">₹6,000<span class="text-sm text-gray-600">/month</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            2-4 hours/day service
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Basic cleaning & housekeeping
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            2 holidays/month
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Free replacement
+                        </li>
+                    </ul>
+                    <button class="w-full bg-trust-blue text-white py-2 rounded-lg hover:bg-blue-600 transition-colors text-sm">Choose Part-time</button>
+                </div>
+                <!-- Full-time Plan -->
+                <div class="bg-trust-blue p-6 rounded-xl shadow-lg text-white relative">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-hygiene-green text-white px-3 py-1 rounded-full text-xs font-semibold">
+                        Most Popular
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Full-time</h4>
+                    <div class="text-3xl font-bold mb-4">₹14,000<span class="text-sm opacity-80">/month</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            8 hours/day service
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Housekeeping + cooking
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            2 holidays/month
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Free replacement
+                        </li>
+                    </ul>
+                    <button class="w-full bg-white text-trust-blue py-2 rounded-lg hover:bg-gray-100 transition-colors font-semibold text-sm">Choose Full-time</button>
+                </div>
+                <!-- Extended Plan -->
+                <div class="bg-soft-blue p-6 rounded-xl shadow-lg">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Extended</h4>
+                    <div class="text-3xl font-bold text-trust-blue mb-4">₹18,000<span class="text-sm text-gray-600">/month</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            12 hours/day service
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Complete home management
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            2 holidays/month
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Priority support
+                        </li>
+                    </ul>
+                    <button class="w-full bg-trust-blue text-white py-2 rounded-lg hover:bg-blue-600 transition-colors text-sm">Choose Extended</button>
+                </div>
+                <!-- Live-in Plan -->
+                <div class="bg-soft-blue p-6 rounded-xl shadow-lg">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Live-in</h4>
+                    <div class="text-3xl font-bold text-trust-blue mb-4">₹20,000<span class="text-sm text-gray-600">/month</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            24/7 live-in service
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Complete household care
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Elderly/child care
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-hygiene-green mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            24/7 support
+                        </li>
+                    </ul>
+                    <button class="w-full bg-trust-blue text-white py-2 rounded-lg hover:bg-blue-600 transition-colors text-sm">Choose Live-in</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Modal Overlay -->
+    <div id="modalOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div id="modalContent" class="bg-white rounded-xl shadow-2xl max-w-sm w-full max-h-[90vh] overflow-y-auto transform transition-all">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 bg-trust-blue rounded-lg flex items-center justify-center mr-2">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold">HomeCare</h4>
+                    </div>
+                    <p class="text-gray-400">India's most trusted domestic help platform. Professional, verified, and reliable services at your doorstep.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">House Maids</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Babysitters</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Elderly Care</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cooks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Company</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Safety & Security</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 +91-9876543210</li>
+                        <li>✉️ support@homecare.in</li>
+                        <li>📍 Mumbai, Delhi, Bangalore</li>
+                        <li>🕒 24/7 Customer Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 HomeCare. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Pricing plan data
+        const pricingPlans = {
+            'Part-time': {
+                title: 'Part-time Plan',
+                price: '₹6,000/month',
+                description: 'Perfect for basic household cleaning and maintenance',
+                features: ['2-4 hours daily service', 'Basic cleaning & housekeeping', 'Sweeping, mopping, dusting', '2 holidays per month', 'Free replacement guarantee', 'Background verified staff'],
+                ideal: 'Ideal for: Small families, working couples, basic cleaning needs'
+            },
+            'Full-time': {
+                title: 'Full-time Plan',
+                price: '₹14,000/month',
+                description: 'Complete household management with cooking and cleaning',
+                features: ['8 hours daily service', 'Housekeeping + cooking', 'Complete meal preparation', 'Kitchen & home maintenance', '2 holidays per month', 'Priority customer support', 'Free replacement guarantee'],
+                ideal: 'Ideal for: Medium to large families, complete home care'
+            },
+            'Extended': {
+                title: 'Extended Plan',
+                price: '₹18,000/month',
+                description: 'Comprehensive home management for busy families',
+                features: ['12 hours daily service', 'Complete home management', 'Cooking + cleaning + organizing', 'Grocery planning assistance', '2 holidays per month', 'Priority support & replacement', 'Dedicated relationship manager'],
+                ideal: 'Ideal for: Large families, elderly care, comprehensive needs'
+            },
+            'Live-in': {
+                title: 'Live-in Plan',
+                price: '₹20,000/month',
+                description: '24/7 comprehensive household and personal care',
+                features: ['24/7 live-in service', 'Complete household care', 'Elderly/child care support', 'Emergency assistance', 'Accommodation provided', '24/7 customer support', 'Monthly performance reviews'],
+                ideal: 'Ideal for: Elderly care, child care, 24/7 assistance needed'
+            }
+        };
+
+        function openPricingModal(planName) {
+            const plan = pricingPlans[planName];
+            if (!plan) return;
+            const isPopular = planName === 'Full-time';
+            const modalContent = document.getElementById('modalContent');
+            modalContent.innerHTML = `
+                <div class="p-4">
+                    <div class="flex justify-between items-start mb-3">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-trust-blue rounded-full flex items-center justify-center mr-2">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            ${isPopular ? '<span class="bg-green-500 text-white px-2 py-1 rounded-full text-xs font-semibold">Popular</span>' : ''}
+                        </div>
+                        <button onclick="closeModal()" class="text-gray-400 hover:text-gray-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1">${plan.title}</h3>
+                    <div class="text-2xl font-bold text-blue-600 mb-2">${plan.price}</div>
+                    <p class="text-gray-600 text-sm mb-3">${plan.description}</p>
+                    <div class="mb-3">
+                        <h4 class="font-semibold text-gray-900 mb-2 text-sm">What's Included:</h4>
+                        <ul class="space-y-1">
+                            ${plan.features.map(feature => `
+                                <li class="flex items-center text-xs text-gray-600">
+                                    <svg class="w-3 h-3 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    ${feature}
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                    <div class="bg-blue-50 p-2 rounded-lg mb-3">
+                        <div class="text-xs font-medium text-blue-800">${plan.ideal}</div>
+                    </div>
+                    <div class="bg-gray-50 p-2 rounded-lg mb-4">
+                        <div class="text-xs text-gray-600 mb-1">Special Offers</div>
+                        <div class="text-xs font-semibold text-gray-900">✓ No advance payment</div>
+                        <div class="text-xs font-semibold text-gray-900">✓ 1-year guarantee</div>
+                        <div class="text-xs font-semibold text-gray-900">✓ 24/7 support</div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button onclick="bookPlan('${planName}')" class="flex-1 bg-trust-blue text-white py-2 px-3 rounded-lg text-sm font-semibold hover:bg-blue-600 transition-colors">
+                            Choose ${planName}
+                        </button>
+                        <button onclick="getPlanQuote('${planName}')" class="flex-1 border-2 border-gray-300 text-gray-700 py-2 px-3 rounded-lg text-sm font-semibold hover:bg-gray-50 transition-colors">
+                            Get Quote
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.getElementById('modalOverlay').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() {
+            document.getElementById('modalOverlay').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        function bookPlan(planName) {
+            closeModal();
+            alert(`Excellent choice! You've selected the ${planName} plan. Our team will contact you within 2 hours to:\n\n• Discuss your specific requirements\n• Schedule a home visit\n• Finalize the service details\n• Arrange the best helper for your needs\n\nNo advance payment required!`);
+        }
+        function getPlanQuote(planName) {
+            closeModal();
+            // You can add logic to pre-fill a contact form or scroll to contact section
+        }
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Choose')) {
+                button.addEventListener('click', function() {
+                    const planName = this.textContent.replace('Choose ', '').replace(/\s.*/, '');
+                    openPricingModal(planName);
+                });
+            }
+        });
+        // Close modal when clicking outside
+        document.getElementById('modalOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

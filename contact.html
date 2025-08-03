@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - HomeCare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'trust-blue': '#2563eb',
+                        'hygiene-green': '#22c55e',
+                        'soft-blue': '#DBEAFE',
+                        'warm-gray': '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20"></svg>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-900">HomeCare</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-blue-600 transition-colors">Pricing</a>
+                    <a href="reviews.html" class="text-gray-700 hover:text-blue-600 transition-colors">Reviews</a>
+                    <a href="whychoose.html" class="text-gray-700 hover:text-blue-600 transition-colors">Why Choose</a>
+
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                    Call Us: +91-9876543210
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Contact Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Google Maps Location & Offices -->
+            <div class="mb-12">
+                <h4 class="text-2xl font-bold text-gray-900 mb-4 text-center">Our Offices</h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                    <div class="bg-white rounded-xl shadow p-6 text-center">
+                        <h5 class="font-semibold text-lg mb-2">Mumbai</h5>
+                        <p class="text-gray-600 text-sm mb-2">Corporate Office</p>
+                        <p class="text-gray-500 text-xs">Lokhandwala, Mumbai, Maharashtra</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6 text-center">
+                        <h5 class="font-semibold text-lg mb-2">Gurgaon</h5>
+                        <p class="text-gray-600 text-sm mb-2">Regional Office</p>
+                        <p class="text-gray-500 text-xs">Flower Valley, Gurgaon, Haryana</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow p-6 text-center">
+                        <h5 class="font-semibold text-lg mb-2">Bangalore</h5>
+                        <p class="text-gray-600 text-sm mb-2">Branch Office</p>
+                        <p class="text-gray-500 text-xs">Godrej Aqua, Bangalore, Karnataka</p>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1160998937!2d72.7410992!3d19.0821978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63b0c8b2e2d%3A0x2e8c2e8c2e8c2e8c!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1628164840000!5m2!1sen!2sin" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get In Touch</h3>
+                <p class="text-lg text-gray-600">Ready to get started? Contact us for a free consultation</p>
+            </div>
+            <div class="bg-soft-blue p-8 rounded-xl shadow-lg">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-trust-blue focus:border-transparent" placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-trust-blue focus:border-transparent" placeholder="+91 9876543210">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-trust-blue focus:border-transparent" placeholder="your.email@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Service Required</label>
+                        <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-trust-blue focus:border-transparent">
+                            <option>Select a service</option>
+                            <option>House Maid</option>
+                            <option>Babysitter</option>
+                            <option>Elderly Care</option>
+                            <option>Cook</option>
+                            <option>Patient Caretaker</option>
+                            <option>Nurse</option>
+                            <option>Driver</option>
+                            <option>Japa Maid</option>
+                            <option>Multiple Services</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-trust-blue focus:border-transparent" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-trust-blue text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-600 transition-colors">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 bg-trust-blue rounded-lg flex items-center justify-center mr-2">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold">HomeCare</h4>
+                    </div>
+                    <p class="text-gray-400">India's most trusted domestic help platform. Professional, verified, and reliable services at your doorstep.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">House Maids</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Babysitters</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Elderly Care</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cooks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Company</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Safety & Security</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 +91-9876543210</li>
+                        <li>✉️ support@homecare.in</li>
+                        <li>📍 Mumbai, Delhi, Bangalore</li>
+                        <li>🕒 24/7 Customer Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 HomeCare. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

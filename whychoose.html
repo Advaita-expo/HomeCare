@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Choose HomeCare?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'trust-blue': '#2563eb',
+                        'hygiene-green': '#22c55e',
+                        'soft-blue': '#DBEAFE',
+                        'warm-gray': '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+        }
+        .why-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans bg-warm-gray">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20"></svg>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-900">HomeCare</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-blue-600 transition-colors">Pricing</a>
+                    <a href="reviews.html" class="text-gray-700 hover:text-blue-600 transition-colors">Reviews</a>
+                    <a href="whychoose.html" class="text-gray-700 hover:text-blue-600 transition-colors">Why Choose</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                    Call Us: +91-9876543210
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Why Choose Section -->
+    <section class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose HomeCare?</h2>
+                <p class="text-lg text-gray-600">Our unique advantages that make us India's most trusted platform</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Free Replacement -->
+                <div class="why-card bg-white p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Shield Check Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M12 3l7 4v5c0 5-3.5 9-7 9s-7-4-7-9V7l7-4z" />
+                            <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Free Replacement</h4>
+                    <p class="text-gray-600 text-sm">Free replacement within 1 year of joining - longest guarantee in the industry</p>
+                </div>
+                <!-- Background Verification -->
+                <div class="why-card bg-white p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- ID Card Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="3" y="7" width="18" height="10" rx="2" />
+                            <circle cx="8" cy="12" r="2" />
+                            <path d="M14 12h4" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Background Verification</h4>
+                    <p class="text-gray-600 text-sm">All staff undergo strict police and address verification for your safety</p>
+                </div>
+                <!-- No Advance Payment -->
+                <div class="why-card bg-white p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-hygiene-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Wallet Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="2" y="7" width="20" height="14" rx="4" />
+                            <circle cx="18" cy="14" r="2" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">No Advance Payment</h4>
+                    <p class="text-gray-600 text-sm">Pay only after you're satisfied with the service. No hidden charges</p>
+                </div>
+                <!-- 200+ Team -->
+                <div class="why-card bg-white p-8 rounded-xl text-center shadow-lg">
+                    <div class="w-14 h-14 bg-trust-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <!-- Team Icon -->
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="7" cy="12" r="3" />
+                            <circle cx="17" cy="12" r="3" />
+                            <circle cx="12" cy="17" r="3" />
+                        </svg>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">200+ Team</h4>
+                    <p class="text-gray-600 text-sm">Dedicated team ensuring transparent process and wide city coverage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 bg-trust-blue rounded-lg flex items-center justify-center mr-2">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold">HomeCare</h4>
+                    </div>
+                    <p class="text-gray-400">India's most trusted domestic help platform. Professional, verified, and reliable services at your doorstep.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">House Maids</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Babysitters</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Elderly Care</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cooks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Company</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Safety & Security</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 +91-9876543210</li>
+                        <li>✉️ support@homecare.in</li>
+                        <li>📍 Mumbai, Delhi, Bangalore</li>
+                        <li>🕒 24/7 Customer Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 HomeCare. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
